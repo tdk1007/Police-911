@@ -36,6 +36,10 @@ gitignored.
 iPhone gyro ──UDP/WiFi/100Hz──▶ gun_helper.py ──SendInput(relative)──▶ PCSX2 ──▶ Police 911
 ```
 
+> **Warning: the helper has no password.** While `gun_helper.py` runs, any device on
+> the same network can move and click this PC's mouse. Use it only on a network you
+> trust, never on public Wi-Fi, and close it when you stop playing.
+
 ## Spike 1 — prove the plumbing (do this first, no game yet)
 
 1. **Windows PC:** install Python 3, then:
