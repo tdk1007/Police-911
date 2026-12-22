@@ -49,3 +49,8 @@ vr/bridge.log
 vr/models/
 vr/claude_voice.session
 vr/claude_voice.log
+
+# --- Personal, machine-specific files ---
+xcuserdata/
+*.xcuserstate
+.claude/settings.local.json
